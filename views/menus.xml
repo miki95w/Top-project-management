@@ -1,0 +1,21 @@
+<odoo>
+    <!-- Top Level Menu -->
+    <menuitem id="menu_top_project_management_root"
+              name="Performance"
+              web_icon="Top_project_management,static/description/icon.png"
+              sequence="10"/>
+
+    <!-- Sub Menu for Projects -->
+    <menuitem id="menu_top_project_management_projects"
+              name="Projects"
+              parent="menu_top_project_management_root"
+              action="project.open_view_project_all"
+              sequence="10"/>
+
+    <!-- Sub Menu for Tasks -->
+    <menuitem id="menu_top_project_management_tasks"
+              name="All Tasks"
+              parent="menu_top_project_management_root"
+              action="project.action_view_all_task"
+              sequence="20"/>
+</odoo>
